@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Fréquence Humaine - Accompagnement personnalisé pour tous les âges">
+    <title>Fréquence Humaine - Accompagnement & Bien-être</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="wave-background">
+        <canvas id="waveCanvas"></canvas>
+    </div>
+
+    <!-- Floating Particles -->
+    <div id="particles"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar glass">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">◉</span>
+                <span class="logo-text">Fréquence Humaine</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#accueil" class="nav-link">Accueil</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#approche" class="nav-link">Approche</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="title-line">Vibrez à votre</span>
+                <span class="title-line highlight">Fréquence Optimale</span>
+            </h1>
+            <p class="hero-subtitle">Accompagnement personnalisé pour révéler votre potentiel unique</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">Commencer mon parcours</a>
+                <a href="#services" class="btn btn-secondary">Découvrir les services</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="frequency-circle pulse"></div>
+            <div class="frequency-circle pulse delay-1"></div>
+            <div class="frequency-circle pulse delay-2"></div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Nos Accompagnements</h2>
+            <p class="section-subtitle">Des services adaptés à chaque étape de votre vie</p>
+
+            <div class="services-grid">
+                <div class="service-card glass" data-aos="fade-up">
+                    <div class="service-icon">🧒</div>
+                    <h3>Enfants & Adolescents</h3>
+                    <p>Accompagnement bienveillant pour aider les jeunes à développer confiance en soi, gestion émotionnelle et épanouissement personnel.</p>
+                    <ul class="service-list">
+                        <li>Soutien scolaire personnalisé</li>
+                        <li>Développement de la confiance</li>
+                        <li>Gestion des émotions</li>
+                        <li>Orientation et coaching</li>
+                    </ul>
+                </div>
+
+                <div class="service-card glass" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon">👤</div>
+                    <h3>Adultes</h3>
+                    <p>Un espace d'écoute et d'évolution pour harmoniser vie professionnelle, personnelle et trouver votre équilibre.</p>
+                    <ul class="service-list">
+                        <li>Coaching de vie</li>
+                        <li>Gestion du stress</li>
+                        <li>Transition professionnelle</li>
+                        <li>Développement personnel</li>
+                    </ul>
+                </div>
+
+                <div class="service-card glass" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon">👴</div>
+                    <h3>Seniors</h3>
+                    <p>Maintenir vitalité, lien social et bien-être pour une vie épanouie à tout âge.</p>
+                    <ul class="service-list">
+                        <li>Maintien du lien social</li>
+                        <li>Activités stimulantes</li>
+                        <li>Bien-être au quotidien</li>
+                        <li>Accompagnement bienveillant</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Approche Section -->
+    <section id="approche" class="approach">
+        <div class="container">
+            <h2 class="section-title">Notre Approche</h2>
+            <p class="section-subtitle">L'humain au cœur de chaque fréquence</p>
+
+            <div class="approach-content">
+                <div class="approach-text glass" data-aos="fade-right">
+                    <h3>Une Méthode Holistique</h3>
+                    <p>Comme chaque être humain émet sa propre fréquence unique, notre approche personnalisée vise à vous accompagner vers votre état d'harmonie optimal.</p>
+
+                    <div class="approach-features">
+                        <div class="feature">
+                            <div class="feature-icon">🎯</div>
+                            <div class="feature-content">
+                                <h4>Personnalisation</h4>
+                                <p>Chaque accompagnement est unique et adapté à vos besoins spécifiques</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">💜</div>
+                            <div class="feature-content">
+                                <h4>Bienveillance</h4>
+                                <p>Un espace d'écoute sans jugement pour votre évolution</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">✨</div>
+                            <div class="feature-content">
+                                <h4>Transformation</h4>
+                                <p>Des outils concrets pour des changements durables</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="approach-visual" data-aos="fade-left">
+                    <div class="frequency-visualization">
+                        <svg viewBox="0 0 400 300" class="wave-svg">
+                            <path id="wave1" class="wave-path" d="M0,150 Q100,100 200,150 T400,150" fill="none" stroke="rgba(138, 43, 226, 0.3)" stroke-width="2"/>
+                            <path id="wave2" class="wave-path" d="M0,150 Q100,100 200,150 T400,150" fill="none" stroke="rgba(138, 43, 226, 0.5)" stroke-width="2"/>
+                            <path id="wave3" class="wave-path" d="M0,150 Q100,100 200,150 T400,150" fill="none" stroke="rgba(138, 43, 226, 0.8)" stroke-width="3"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits">
+        <div class="container">
+            <div class="benefits-grid">
+                <div class="benefit-item glass" data-aos="zoom-in">
+                    <div class="benefit-number">01</div>
+                    <h3>Écoute Active</h3>
+                    <p>Un accompagnement centré sur vos besoins réels</p>
+                </div>
+                <div class="benefit-item glass" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="benefit-number">02</div>
+                    <h3>Approche Moderne</h3>
+                    <p>Des méthodes innovantes et éprouvées</p>
+                </div>
+                <div class="benefit-item glass" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="benefit-number">03</div>
+                    <h3>Résultats Durables</h3>
+                    <p>Des transformations qui s'inscrivent dans le temps</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Commencez Votre Transformation</h2>
+            <p class="section-subtitle">Prenez rendez-vous pour un premier échange gratuit</p>
+
+            <div class="contact-content">
+                <form class="contact-form glass" data-aos="fade-up">
+                    <div class="form-group">
+                        <input type="text" id="name" required>
+                        <label for="name">Votre nom</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" required>
+                        <label for="email">Votre email</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="phone">
+                        <label for="phone">Téléphone (optionnel)</label>
+                    </div>
+                    <div class="form-group">
+                        <select id="service" required>
+                            <option value="">Choisir un service</option>
+                            <option value="enfants">Accompagnement Enfants & Adolescents</option>
+                            <option value="adultes">Accompagnement Adultes</option>
+                            <option value="seniors">Accompagnement Seniors</option>
+                        </select>
+                        <label for="service">Type d'accompagnement</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="5" required></textarea>
+                        <label for="message">Votre message</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Envoyer ma demande</button>
+                </form>
+
+                <div class="contact-info glass" data-aos="fade-up" data-aos-delay="100">
+                    <h3>Informations de Contact</h3>
+                    <div class="info-item">
+                        <div class="info-icon">📧</div>
+                        <div class="info-content">
+                            <h4>Email</h4>
+                            <p>contact@frequence-humaine.fr</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">📱</div>
+                        <div class="info-content">
+                            <h4>Téléphone</h4>
+                            <p>+33 (0)6 XX XX XX XX</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">⏰</div>
+                        <div class="info-content">
+                            <h4>Disponibilité</h4>
+                            <p>Lun - Ven : 9h - 19h<br>Sam : Sur rendez-vous</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link glass">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link glass">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link glass">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Fréquence Humaine</h3>
+                    <p>Vibrez à votre fréquence optimale</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#approche">Approche</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Légal</h4>
+                    <ul>
+                        <li><a href="#">Mentions légales</a></li>
+                        <li><a href="#">Politique de confidentialité</a></li>
+                        <li><a href="#">CGV</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Fréquence Humaine. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
